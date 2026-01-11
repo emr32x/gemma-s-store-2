@@ -1,0 +1,18 @@
+[
+  {
+    "nombre": "Google TTS Premium",
+    "version": "1.0",
+    "autor": "Diamond",
+    "descripcion": "Motor de texto a voz optimizado con respuesta rápida.",
+    "url": "https://github.com/emr32x/gemma-s-store-2/releases/download/v1.0/Google.TTS_20251103220723.ppk",
+    "sha256": "9F684BB77D794CECBB2BE898A32975D3E7BDF8855DC53A078498AF1993B70818"
+  },
+  {
+    "nombre": "Teléfono Accesible 2.0",
+    "version": "2.0",
+    "autor": "Diamond",
+    "descripcion": "Gestor de llamadas y contactos accesible.",
+    "url": "https://github.com/emr32x/gemma-s-store-2/releases/download/v1.0/Telefono.accesible.2.0_20251023073903.ppk",
+    "sha256": "569799B052CC3AD1F990ABC3A97C4EB1A6EFBAFDE9D48C587E5B294AD7FF4EEA"
+  }
+]
